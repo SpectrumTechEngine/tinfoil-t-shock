@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>What They Will Do in the Future - The Tinfoil T-Shock</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="logo"><a href="index.html">THE TINFOIL <span class="nowrap">T-SHOCK</span></a></p>
+    <p class="tag">The news they don't want you to have</p>
+  </header>
+  <nav aria-label="Main menu">
+    <a href="index.html">Home</a><a href="people-you-know.html">People You Know</a><a href="in-your-home.html">In Your Home</a><a href="sea-and-sky.html">Sea &amp; Sky</a><a href="the-machines.html">The Machines</a><a href="how-they-control-us.html">How They Control Us</a><a href="the-future.html" aria-current="page">What They Will Do in the Future</a><a href="about-trevor.html">About Trevor</a><a href="about-them.html">About Them</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <h1 class="section">What They Will Do in the Future</h1>
+  <p class="intro">I'm not guessing.</p>
+  <div class="grid">
+    <article class="card">
+      <div class="shot"><img src="img/spoon.jpg" width="800" height="500" alt="Grainy photo of a screen that says your free trial of spoon has ended"><time>03 MAR 2029</time></div>
+      <h3>By 2029, you'll be paying every month to sit down</h3>
+      <p>It's not the money I minded. It's that the chair knew my name.</p>
+      <div class="story" id="story-chair" hidden><!--chair-->
+      <p class="byline">By <b>Trevor "The Truth" Tobin</b></p>
+      <p>I'll tell you how it goes, and you can do what you like with it.</p>
+      <p>You come in from work. You're tired. You sit down in your own kitchen, on your own chair, and it's grand for about a minute. Then the chair says, <strong>"Hello, Trevor. You have used your free sitting."</strong></p>
+      <p>And it gets very slightly lower.</p>
+      <h3>IT STARTED WITH A WARM ONE</h3>
+      <p>You think I'm making that up. They've already tried it. A few years ago, BMW was selling cars, in some countries, with heated seats in them. The heater was in the seat. You'd bought the seat. But if you wanted it to <em>heat</em>, it was <a href="https://www.theregister.com/2023/09/09/bmw_car_seats/" target="_blank" rel="noopener">about eighteen dollars a month</a>.</p>
+      <p>People were raging, and in 2023 BMW dropped it. Everybody said, "We won."</p>
+      <p>You didn't win. They only wanted to know <u>what you'd say</u>. You said it was a disgrace to charge for a <strong>warm</strong> seat. Nobody said a word about the cold ones. <mark>They wrote that down.</mark></p>
+      <h3>THEN THE FRIDGE STARTED TALKING</h3>
+      <p>In 2025, Samsung began putting <a href="https://fortune.com/2025/09/19/samsung-family-hub-refrigerators-advertisements/" target="_blank" rel="noopener">advertisements on the front of some of its fridges</a> in America. These were fridges that people had already bought. They were asleep in bed, and the fridge got an update.</p>
+      <p>Look at what those two have in common. In the first one, you own the thing, but not what it does. In the second one, you own the thing, <strong>but not what it says</strong>. There's only one step left after that, and it's a small one.</p>
+      <h3>THE ORDER IT HAPPENS IN</h3>
+      <p>The kettle's first. Two boils a day for free, and after that it wants a card. People give out for a week.</p>
+      <p>Then it's the good scissors. Then the doorbell, which will only ring for people who've signed up. Then the big light, and I'll be honest, <strong>nobody misses the big light</strong>.</p>
+      <p>The chairs come in that autumn. There's a Basic, a Plus and a Family. On Basic, you can sit, but you can't lean back. You'll see people in cafés, bolt upright, saying they prefer it.</p>
+      <p>The spoons are last. I told you about the <a href="about-them.html">spoons</a>.</p>
+      <h3>WHY THEY WANT YOU STANDING</h3>
+      <p>It was never about the few euro. They have all the money already. Where would they put more?</p>
+      <p>It's this. A man who owns his chair can sit in it and say, "I'm not going." You can't do a thing with him. But if he's <em>renting</em> the chair, he has to keep in with somebody. He'll be careful about what he says. He'll be careful where he says it. <mark>They don't have to take anything from you. They only have to be able to.</mark></p>
+      <h3>WHAT YOU CAN DO</h3>
+      <p>Get a wooden chair. An old one, with nothing in it. Turn it upside down and look underneath. If there's chewing gum, you're all right. <strong>If there's a light, put it back down gently.</strong></p>
+      <p>And hold on to your spoons. A plain steel spoon was going for two hundred euro when I was there.</p>
+      <p>When I was in town, I mean. Anyway.</p>
+      <p class="further">If you can't wait until 2029 to be bossed around by your own belongings, there's <a href="the-machines.html#open-story-smart-watch">the watch on your wrist</a>.</p>
+      <!--/chair--></div>
+      <button class="more" data-more aria-expanded="false" aria-controls="story-chair">Read on before it's deleted</button>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <p><strong>THIS IS A PARODY.</strong> Trevor isn't real, and neither are his conclusions or the people he quotes. Document 44-B is made up, and the conversation in it is borrowed from a film. Some of the facts are true, and the links go to real websites that have nothing to do with us. What Trevor does with them is not true. <strong>(That's what they made us write.)</strong></p>
+</footer>
+
+<script>
+// "Read on" opens and closes a story, right where it is on the page
+document.querySelectorAll('[data-more]').forEach(b => b.onclick = () => {
+  const story = document.getElementById(b.getAttribute('aria-controls')), card = b.closest('article');
+  const open = story.hidden;
+  story.hidden = !open;
+  b.setAttribute('aria-expanded', String(open));
+  b.textContent = open ? "Hide it, someone's coming" : "Read on before it's deleted";
+  if (card.classList.contains('card')) card.classList.toggle('open', open);
+  if (card.classList.contains('card') || !open) card.scrollIntoView();
+});
+// A link like in-your-home.html#open-story-immersion opens that story
+const openLinked = () => {
+  const story = document.getElementById(location.hash.replace('#open-', ''));
+  if (!story) return;
+  if (story.hidden) document.querySelector('[aria-controls="' + story.id + '"]').click();
+  story.closest('article').scrollIntoView();
+};
+addEventListener('hashchange', openLinked);
+document.querySelectorAll('.further a').forEach(a => a.addEventListener('click', () => setTimeout(openLinked)));
+openLinked();
+</script>
+</body>
+</html>

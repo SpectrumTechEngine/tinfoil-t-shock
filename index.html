@@ -14,7 +14,7 @@
     <p class="tag">The news they don't want you to have</p>
   </header>
   <nav aria-label="Main menu">
-    <a href="index.html" aria-current="page">Home</a><a href="people-you-know.html">People You Know</a><a href="how-they-control-us.html">How They Control Us</a><a href="about-trevor.html">About Trevor</a><a href="about-them.html">About Them</a>
+    <a href="index.html" aria-current="page">Home</a><a href="people-you-know.html">People You Know</a><a href="in-your-home.html">In Your Home</a><a href="sea-and-sky.html">Sea &amp; Sky</a><a href="the-machines.html">The Machines</a><a href="how-they-control-us.html">How They Control Us</a><a href="the-future.html">What They Will Do in the Future</a><a href="about-trevor.html">About Trevor</a><a href="about-them.html">About Them</a>
   </nav>
 </div>
 
@@ -93,6 +93,7 @@
         <p>Before 1992, any of us could look at a tax bill and say, "Well, SHE doesn't pay it." It was the last good excuse the ordinary person had. One tape, one fire, and it was gone.</p>
         <p><mark>They didn't make the Queen pay tax to get HER money. They did it so you'd stop complaining about YOURS.</mark></p>
         <p>And did you complain today? <strong>EXACTLY.</strong></p>
+        <p class="further">If you want to know more about what MI5 get up to with a recording, I've written about <a href="how-they-control-us.html#open-story-rafter">the night Operation RAFTER went wrong</a>.</p>
       </div>
       <button class="more" data-more aria-expanded="false" aria-controls="rest">Read on before it's deleted</button>
     </div>
@@ -114,6 +115,16 @@ document.querySelectorAll('[data-more]').forEach(b => b.onclick = () => {
   if (card.classList.contains('card')) card.classList.toggle('open', open);
   if (card.classList.contains('card') || !open) card.scrollIntoView();
 });
+// A link like in-your-home.html#open-story-immersion opens that story
+const openLinked = () => {
+  const story = document.getElementById(location.hash.replace('#open-', ''));
+  if (!story) return;
+  if (story.hidden) document.querySelector('[aria-controls="' + story.id + '"]').click();
+  story.closest('article').scrollIntoView();
+};
+addEventListener('hashchange', openLinked);
+document.querySelectorAll('.further a').forEach(a => a.addEventListener('click', () => setTimeout(openLinked)));
+openLinked();
 </script>
 </body>
 </html>

@@ -101,3 +101,4 @@ h1.section { color:#fff; font-size:clamp(26px,4.6vw,38px); margin:24px 0 8px; le
 .intro { font-size:19px; margin:0 0 18px; }
 a.more { display:inline-block; align-self:center; text-decoration:none; }
 nav a[aria-current] { color:#fff; font-weight:bold; text-decoration:none; }
+.story p.further, .card .story p.further { border-top:1px solid #777; margin-top:30px; padding-top:14px; } .further a { color:#00c; }

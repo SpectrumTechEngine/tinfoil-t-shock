@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>People You Know - The Tinfoil T-Shock</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="logo"><a href="index.html">THE TINFOIL <span class="nowrap">T-SHOCK</span></a></p>
+    <p class="tag">The news they don't want you to have</p>
+  </header>
+  <nav aria-label="Main menu">
+    <a href="index.html">Home</a><a href="people-you-know.html" aria-current="page">People You Know</a><a href="how-they-control-us.html">How They Control Us</a><a href="about-trevor.html">About Trevor</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <h1 class="section">People You Know</h1>
+  <p class="intro">You've seen their faces. You haven't seen their files.</p>
+  <div class="grid">
+    <article class="card">
+      <div class="shot"><img src="img/castle.jpg" width="1000" height="600" alt="Grainy black and white photo of a gate at Windsor Castle"></div>
+      <h3>Dublin crime boss made the Queen pay tax</h3>
+      <p>One sentence in a tunnel. One cassette. One castle on fire.</p>
+      <a class="more" href="index.html">Read on before it's deleted</a>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <p><strong>THIS IS A PARODY.</strong> Trevor isn't real, and neither are his conclusions or the people he quotes. Document 44-B is made up, and the conversation in it is borrowed from a film. Some of the facts are true, and the links go to real websites that have nothing to do with us. What Trevor does with them is not true. <strong>(That's what they made us write.)</strong></p>
+</footer>
+
+<script>
+// "Read on" opens and closes a story, right where it is on the page
+document.querySelectorAll('[data-more]').forEach(b => b.onclick = () => {
+  const story = document.getElementById(b.getAttribute('aria-controls')), card = b.closest('article');
+  const open = story.hidden;
+  story.hidden = !open;
+  b.setAttribute('aria-expanded', String(open));
+  b.textContent = open ? "Hide it, someone's coming" : "Read on before it's deleted";
+  if (card.classList.contains('card')) card.classList.toggle('open', open);
+  if (card.classList.contains('card') || !open) card.scrollIntoView();
+});
+</script>
+</body>
+</html>
